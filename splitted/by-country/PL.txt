@@ -1,2 +1,1 @@
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?encryption=none&fp=chrome&security=tls&sni=pl2.omgcloud.ru&type=grpc#🇵🇱%20@CAA_V2ray%20|%20TS
-vless://70d8651a-3fce-4e11-8f13-912ee01c1066@187.52.45.236:443?mode=gun&security=reality&encryption=none&pbk=FjY0N4j06c6zkK2Rrk3fIs3L5W48CwsYaSoiGnts-jI&fp=chrome&type=grpc&serviceName=grpc&sni=povar.tallreed.com#🇵🇱%20@CAA_V2ray%20|%20TS
