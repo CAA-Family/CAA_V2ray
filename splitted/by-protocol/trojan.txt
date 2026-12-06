@@ -1,3 +1,3 @@
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t07.emfast.top#🇺🇸%20@CAA_V2ray%20|%20TS
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756#🇺🇸%20@CAA_V2ray%20|%20TS
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t07.emfast.top#🇺🇸%20@CAA_V2ray%20|%20TS
 trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?sni=jpk.wentibuxiaobuda.xyz&type=tcp#🇯🇵%20@CAA_V2ray%20|%20TS
