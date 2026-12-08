@@ -1,3 +1,5 @@
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.96:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=tr1.nfnpx.online&security=reality&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62#🇹🇷%20@CAA_V2ray%20|%20TS
+vless://4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18@78.135.73.190:443?security=tls&sni=direct-turkey.gamecenter-apple.info&alpn=http/1.1&fp=chrome&type=ws&host=direct-turkey.gamecenter-apple.info&path=/2PDrNF7CCXQrRUSXflJ1Mw3l#🇹🇷%20@CAA_V2ray%20|%20TS
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ@tr.subscriptionservice.ir:2089?#🇹🇷%20@CAA_V2ray%20|%20TS
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@206.1.101.220:25037?security=reality&encryption=none&pbk=m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=portal-usa.peregrine-sub.net&sid=c25cd373738c2b47#🇹🇷%20@CAA_V2ray%20|%20TS
 vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@64.49.15.180:2083?security=reality&encryption=none&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#🇹🇷%20@CAA_V2ray%20|%20TS
