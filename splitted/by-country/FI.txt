@@ -1,4 +1,5 @@
-vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@fi-hel-1.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=firefox&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#🇫🇮%20@CAA_V2ray%20|%20TS
-ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#🇫🇮%20@CAA_V2ray%20|%20TS
+trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?alpn=http/1.1&fp=chrome&host=5.222.50.86&path=/connect/c793b4d749868ce5ebc23da06570f20e&security=tls&sni=5.222.50.86&type=ws#🇫🇮%20@CAA_V2ray%20|%20TS
 vless://aefad5ba-0f2f-4ff9-bbb6-33c3c954efce@193.233.199.233:8443?security=reality&encryption=none&pbk=G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=5f72ca3cb6ccd3f7#🇫🇮%20@CAA_V2ray%20|%20TS
+ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#🇫🇮%20@CAA_V2ray%20|%20TS
+vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@fi-hel-1.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=firefox&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#🇫🇮%20@CAA_V2ray%20|%20TS
 vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?encryption=none&fp=&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&security=reality&sid=67ece882d65d0f1a&sni=m.vk.com&type=tcp#🇫🇮%20@CAA_V2ray%20|%20TS
