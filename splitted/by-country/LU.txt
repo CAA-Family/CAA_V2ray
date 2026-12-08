@@ -1,0 +1,1 @@
+vless://bec73e79-a311-45f5-bfdc-7ec29343b252@subgift3.gcorecdn.com:443?path=/t.me-SubGift&security=tls&encryption=mlkem768x25519plus.native.0rtt.akSjofdKlYOGikwg9mLebADYefVsD4ONpod8kMs4Vhk&insecure=0&host=subgift3.gcorecdn.com&type=ws&allowInsecure=0&flow=xtls-rprx-vision&sni=subgift3.gcorecdn.com#🇱🇺%20@CAA_V2ray%20|%20TS
