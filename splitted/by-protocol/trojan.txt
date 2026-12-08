@@ -1,2 +1,1 @@
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top#🇩🇪%20@CAA_V2ray%20|%20TS
-trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?alpn=http/1.1&fp=chrome&host=5.222.50.86&path=/connect/c793b4d749868ce5ebc23da06570f20e&security=tls&sni=5.222.50.86&type=ws#🇫🇮%20@CAA_V2ray%20|%20TS
