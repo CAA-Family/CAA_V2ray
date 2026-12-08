@@ -1,3 +1,1 @@
-vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&security=reality&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp#🇷🇺%20@CAA_V2ray%20|%20TS
-vless://45e66283-51ea-4184-8104-bef27b73b989@3ac64dg.msk5.hopnode.icu:443?encryption=none&fp=&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&security=reality&serviceName=df15f9ab7ee1&sid=36042356472229fd&sni=3ac64dg.msk5.hopnode.icu&type=grpc#🇷🇺%20@CAA_V2ray%20|%20TS
 vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443/?type=xhttp&encryption=none&flow=&security=tls&sni=4c922a45.ferrin.uk&alpn=h2&fp=chrome#🇷🇺%20@CAA_V2ray%20|%20TS
