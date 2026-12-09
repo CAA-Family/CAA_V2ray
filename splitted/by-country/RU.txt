@@ -1,4 +1,4 @@
-vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&security=reality&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp#🇷🇺%20@CAA_V2ray%20|%20TS
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#🇷🇺%20@CAA_V2ray%20|%20TS
+vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@45.141.76.7:2087?security=reality&encryption=none&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=tse1.hat.onl&sid=ce680883ad484149#🇷🇺%20@CAA_V2ray%20|%20TS
 vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443/?type=xhttp&encryption=none&flow=&security=tls&sni=4c922a45.ferrin.uk&alpn=h2&fp=chrome#🇷🇺%20@CAA_V2ray%20|%20TS
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&mode=auto&path=/api/v2/nl-xhttp/&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#🇷🇺%20@CAA_V2ray%20|%20TS
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#🇷🇺%20@CAA_V2ray%20|%20TS
