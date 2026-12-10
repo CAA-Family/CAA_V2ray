@@ -1,5 +1,2 @@
-vless://732065d9-b731-4199-95ce-232baf296246@trtn.fusetea.ir:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#🇹🇷%20@CAA_V2ray%20|%20TS
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ@107.161.174.215:2089#🇹🇷%20@CAA_V2ray%20|%20TS
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.96:443?security=reality&encryption=none&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=tr1.nfnpx.online&sid=76fcb5564b425e62#🇹🇷%20@CAA_V2ray%20|%20TS
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ@tr.subscriptionservice.ir:2089#🇹🇷%20@CAA_V2ray%20|%20TS
-vless://4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18@78.135.73.190:443?security=tls&sni=direct-turkey.gamecenter-apple.info&alpn=http/1.1&fp=chrome&type=ws&host=direct-turkey.gamecenter-apple.info&path=/2PDrNF7CCXQrRUSXflJ1Mw3l#🇹🇷%20@CAA_V2ray%20|%20TS
+vless://732065d9-b731-4199-95ce-232baf296246@trtn.fusetea.ir:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#🇹🇷%20@CAA_V2ray%20|%20TS
