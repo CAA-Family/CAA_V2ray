@@ -1,4 +1,4 @@
-vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?mode=auto&path=/&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=4c922a45.ferrin.uk#🇷🇺%20@CAA_V2ray%20|%20TS
+vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?alpn=h2&encryption=none&fp=chrome&mode=auto&security=tls&sni=4c922a45.ferrin.uk&type=xhttp#🇷🇺%20@CAA_V2ray%20|%20TS
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#🇷🇺%20@CAA_V2ray%20|%20TS
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&mode=auto&path=/api/v2/nl-xhttp/&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#🇷🇺%20@CAA_V2ray%20|%20TS
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=/lv&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#🇷🇺%20@CAA_V2ray%20|%20TS
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#🇷🇺%20@CAA_V2ray%20|%20TS
