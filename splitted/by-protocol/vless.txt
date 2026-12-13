@@ -1,6 +1,3 @@
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@104.21.28.121:443?path=/75ORQgNr6jZIslIsSj&security=tls&encryption=none&insecure=0&fp=unsafe&type=httpupgrade&allowInsecure=0&sni=3.66-02.kdns.fr#🇺🇸%20@CAA_V2ray%20|%20TS
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.146.30:443?path=/75ORQgNr6jZIslIsSj&security=tls&encryption=none&insecure=0&host=3.66-02.kdns.fr&fp=chrome&type=httpupgrade&allowInsecure=0&sni=3.66-02.kdns.fr#🇺🇸%20@CAA_V2ray%20|%20TS
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.146.30:443?path=/75ORQgNr6jZIslIsSj&security=tls&encryption=none&insecure=0&fp=chrome&type=httpupgrade&allowInsecure=0&sni=3.66-02.kdns.fr#🇺🇸%20@CAA_V2ray%20|%20TS
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#🇵🇱%20@CAA_V2ray%20|%20TS
 vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?alpn=h2,http/1.1&encryption=none&fp=chrome&host=ch2.skskks.top&mode=auto&path=/xh&security=tls&sni=ch2.skskks.top&type=xhttp#🇨🇭%20@CAA_V2ray%20|%20TS
 vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?mode=auto&path=/xh&security=tls&alpn=h2&encryption=none&host=ch3.skskks.top&fp=chrome&type=xhttp&sni=ch3.skskks.top#🇨🇭%20@CAA_V2ray%20|%20TS
@@ -22,7 +19,6 @@ vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.118.45:2083?security=tls&enc
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🇮🇷%20@CAA_V2ray%20|%20TS
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096/?type=ws&encryption=none&flow=&path=/cdn/v3/live?ed#🇩🇪%20@CAA_V2ray%20|%20TS
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#🇷🇺%20@CAA_V2ray%20|%20TS
-vless://8344360f-0349-4784-a19f-33fd92e89389@104.18.53.172:8443?mode=gun&security=tls&encryption=none&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#🇺🇸%20@CAA_V2ray%20|%20TS
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.26.14.111:2083?security=tls&encryption=none&type=ws&allowInsecure=0&sni=site.check-looks.space#🇺🇸%20@CAA_V2ray%20|%20TS
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?path=/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🇺🇸%20@CAA_V2ray%20|%20TS
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&type=ws&allowInsecure=0&sni=site.check-looks.space#🇺🇸%20@CAA_V2ray%20|%20TS
