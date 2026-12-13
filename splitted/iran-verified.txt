@@ -143,7 +143,6 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.48:5555#🇯🇵%20@CAA_V2ray%20|%20TS
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.176:5555#🇯🇵%20@CAA_V2ray%20|%20TS
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.142:5555#🇯🇵%20@CAA_V2ray%20|%20TS
 ss://YWVzLTI1Ni1nY206TmVrb0NsYXVkZUtvcmVhbjIwMjYh@203.236.144.48:8388#🇰🇷%20@CAA_V2ray%20|%20TS
-vless://59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72@134.185.81.5:47881?security=reality&encryption=none&pbk=6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.tesla.com&sid=38d72071#🇸🇬%20@CAA_V2ray%20|%20TS
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?EVAY_VPN---EVAY_VPN---EVAY_VPN---EVAY_VPN&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇸🇬%20@CAA_V2ray%20|%20TS
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#🇷🇺%20@CAA_V2ray%20|%20TS
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.74.177:2083?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=tls&type=ws&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#🇺🇸%20@CAA_V2ray%20|%20TS
