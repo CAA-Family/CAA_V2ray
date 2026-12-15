@@ -1,1 +1,2 @@
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?host=ganniniang-hahaha.pages.dev&path=/&sni=ganniniang-hahaha.pages.dev&type=ws#🇨🇷%20@CAA_V2ray%20|%20TS
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#🇺🇸%20@CAA_V2ray%20|%20TS
