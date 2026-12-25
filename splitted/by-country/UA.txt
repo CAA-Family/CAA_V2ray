@@ -1,5 +1,5 @@
-vless://ea536de8-b654-44f4-b5f4-64f21d4c74a4@217.12.210.29:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I&sid=7c6ddbd9d5a814ad#🇺🇦%20@CAA_V2ray%20|%20TS
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.7:52014?flow=xtls-rprx-vision&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&host=&fp=chrome&headerType=none&sni=cloudflare.com&type=tcp&security=reality#🇺🇦%20@CAA_V2ray%20|%20TS
+vless://ea536de8-b654-44f4-b5f4-64f21d4c74a4@217.12.210.29:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I&sid=7c6ddbd9d5a814ad#🇺🇦%20@CAA_V2ray%20|%20TS
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.94.237.9:19999#🇺🇦%20@CAA_V2ray%20|%20TS
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.237.18:19999#🇺🇦%20@CAA_V2ray%20|%20TS
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.94.237.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇺🇦%20@CAA_V2ray%20|%20TS
